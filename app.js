@@ -3,7 +3,7 @@
  */
 
 // --- CONFIGURAÇÃO ---
-const API_URL = 'https://script.google.com/macros/s/AKfycbwtIzm0fgJLQOjDNfn5GqN1uNE7IveGXx4BMuAFlDmKrUBw5l5MkUwfrOxsNQeUYP3nXA/exec'; // URL do Apps Script após deploy
+const API_URL = 'https://script.google.com/macros/s/AKfycbwa8v4pRC37uU9pRBTmtRWZEEfLyr5cFeafqTNgiCK0J_0yWz54MVgpw-YB5LaTobGvqw/exec'; // URL do Apps Script após deploy
 const LOGO_SVG = `<svg viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg">
     <style>
         .text { font-family: 'Montserrat', sans-serif; fill: white; text-transform: uppercase; }
